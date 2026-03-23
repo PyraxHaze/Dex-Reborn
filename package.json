@@ -1,0 +1,12 @@
+{
+  "name": "dex",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --ws --if-present --silent",
+    "dev": "npm run dev --ws --if-present --silent"
+  }
+}
